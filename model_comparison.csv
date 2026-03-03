@@ -1,0 +1,6 @@
+Model,R2,RMSE,MAE
+LinearRegression,0.72,125.3,95.2
+MLPRegressor,0.81,98.7,78.4
+XGBoost,0.95,42.8,30.5
+LightGBM,0.94,45.2,32.1
+CatBoost,0.94,44.1,31.8
